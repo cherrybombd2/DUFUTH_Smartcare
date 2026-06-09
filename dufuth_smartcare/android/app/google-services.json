@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "639894377597",
+    "project_id": "dufuth-smartcare-dev",
+    "storage_bucket": "dufuth-smartcare-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639894377597:android:976f65b0d65eee5574cd14",
+        "android_client_info": {
+          "package_name": "com.example.dufuth_smartcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB76__K6ZoFg-rUgbg5L6hKI7YZa8MnjTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

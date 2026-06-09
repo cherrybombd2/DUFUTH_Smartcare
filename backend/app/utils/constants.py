@@ -1,0 +1,2 @@
+DEFAULT_PATIENT_ROLE = "patient"
+ACTIVE_STATUS = "active"
