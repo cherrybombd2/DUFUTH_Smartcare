@@ -33,7 +33,9 @@ app.add_middleware(
 )
 
 
-@app.get("/health", tags=["health"])
+# Accept both GET and HEAD so uptime monitors (UptimeRobot defaults to HEAD)
+# get a 200 instead of 405 Method Not Allowed.
+@app.api_route("/health", methods=["GET", "HEAD"], tags=["health"])
 def healthcheck() -> dict[str, str]:
     return {"status": "ok"}
 

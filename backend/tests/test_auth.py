@@ -50,6 +50,13 @@ def test_healthcheck(client):
     assert response.json() == {"status": "ok"}
 
 
+def test_healthcheck_head(client):
+    # Uptime monitors (e.g. UptimeRobot) default to HEAD; it must return 200.
+    response = client.head("/health")
+
+    assert response.status_code == 200
+
+
 def test_verify_token(client):
     client.app.dependency_overrides[get_auth_service] = override_auth_service
 
